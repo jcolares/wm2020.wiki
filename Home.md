@@ -5,3 +5,12 @@
 1. Subir o codigo que já está pronto para o GitHub
 1. Disponibilizar diagrama do projeto
 1. Listar atividade em aberto
+
+
+# Etapas da geração da GEI
+1 segmentar (rede do Jeff) -> silhuetas
+2. escalar as silhuetas para que a pessoa sempre fique com a mesma altura
+3. alinhar as silhuetas pela centroide da parte superior
+4. cropar as imagens
+5. calcular a media entre as imagens --> gei
+
