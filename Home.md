@@ -8,7 +8,7 @@
 
 
 # Etapas da geração da GEI
-1 segmentar (rede do Jeff) -> silhuetas
+1. segmentar (rede do Jeff) -> silhuetas
 2. escalar as silhuetas para que a pessoa sempre fique com a mesma altura
 3. alinhar as silhuetas pela centroide da parte superior
 4. cropar as imagens
